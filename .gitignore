@@ -1,0 +1,7 @@
+log.txt
+*.zip
+agent-trace/
+code/traces/
+code/evaluation/evaluation.md
+code/evaluation/usage_report.md
+output.csv
